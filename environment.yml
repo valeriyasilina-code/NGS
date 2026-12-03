@@ -1,0 +1,20 @@
+name: sclc-rnaseq-de
+channels:
+  - conda-forge
+  - bioconda
+  - defaults
+dependencies:
+  - sra-tools=3.0.3
+  - fastp=0.23.4
+  - salmon=1.10.2
+  - multiqc>=1.21
+  - r-base>=4.3
+  - bioconductor-tximport
+  - bioconductor-deseq2
+  - bioconductor-apeglm
+  - bioconductor-fgsea
+  - bioconductor-enhancedvolcano
+  - r-msigdbr
+  - r-pheatmap
+  - r-ggplot2
+  - r-data.table
